@@ -26,7 +26,6 @@
 
 body {
 	margin: 0 auto;
-	color: white;
 }
 
 header {
@@ -36,7 +35,7 @@ header {
 .nav-bar {
 	display: flex;
 	height: 42px;
-	max-width: 800px;
+	max-width: 1000px;
 	margin: 0 auto;
 	justify-content: space-between;
 	align-items: center;
@@ -67,27 +66,31 @@ a {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	max-width: 800px;
+	max-width: 1000px;
 	margin: 0 auto;
+	gap: 50px;
+	height: 500px;
 }
 
 .main-text {
-	width: 400px;	
+	width: 500px;
 }
 
 .main-text h1 {
 	font-size: var(--hero-main-text-size);
 	color: var(--hero-main-text-color);
 	font-weight: var(--hero-main-text-weight);
+	margin-bottom: 0;
 }
 
 .main-text p {
 	font-size: var(--hero-secondary-text-size);
 	color: var(--hero-secondary-text-color);
+
 }
 
 .main-image {
-	width: 400px;
+	width: 500px;
 }
 
 .sign-up-button-main {
@@ -95,10 +98,13 @@ a {
 	border: none;
 	border-radius: 5px;
 	color: white;
+	width: 100px;
+	height: 30px;
+	font-weight: bold;
 }
 
 .middle-section {
-	width: 800px;
+	width: 1000px;
 	margin: 0 auto;
 	text-align: center;
 	color: black;
@@ -108,6 +114,7 @@ a {
 	font-size: var(--information-text-size);
 	color: var(--information-text-color);
 	font-weight: var(--information-text-weight);
+	margin: 50px;
 }
 
 .box-frame {
@@ -120,6 +127,7 @@ a {
 .middle-box {
 	display: flex;
 	justify-content: space-around;
+	margin-bottom: 100px;
 }
 
 .ilustration-box {
@@ -137,32 +145,60 @@ a {
 .quote-box {
 	width: 800px;
 	margin: 0 auto;
-	text-align: center;
+	text-align: left;
+	padding: 50px;
 }
 
 .quote {
 	color: var(--quote-text-color);
 	font-style: var(--quote-text-style);
 	font-size: var(--quote-text-size);
-	font-weight: var(--quote-text-weight);
+	font-weight: 200;
 }
 
 .quote-author{
 	text-align: right;
 	margin-right: 50px;
+	font-weight: bold;
 }
 
 .call-to-action {
 	background-color: var(--button-color);
 	width: 800px;
 	border-radius: 5px;
-	margin: 0 auto;
+	margin: 100px auto;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 25px;
+}
+
+.call-to-action-box {
+	color: white;
+	margin: 20px;
+}
+
+.call-to-action-box h3,
+.call-to-action-box p {
+	margin: 0;
+}
+
+.sign-up-button-cta {
+	border: 2px solid white;
+	background-color: var(--button-color);
+	width: 100px;
+	height: 30px;
+	font-weight: bold;
+	color: white;
+	border-radius: 5px;
 }
 
 footer {
 	background-color: var(--dark-background-color);
+	color: white;
 	height: 50px;
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	margin: 0;
 }
