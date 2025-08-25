@@ -8,7 +8,7 @@
 	--hero-secondary-text-size: 18px;
 	--hero-secondary-text-color: #E5E7EB;
 	--header-logo-size:24px;
-	--header-logo-text: #F9FAF8;
+	--header-logo-color: #F9FAF8;
 	--button-color: #3882F6;
 	--information-text-size: 38px;
 	--information-text-color: #1F2937;
@@ -42,9 +42,16 @@ header {
 	align-items: center;
 }
 
+.logo {
+	font-size: var(--header-logo-size);
+	color: var(--header-logo-color);
+}
+
 .header-links ul {
 	display: flex;
 	gap: 16px;
+	font-size: var(--hero-secondary-text-size);
+	color: var(--hero-secondary-text-color);
 }
 
 li {
@@ -65,11 +72,29 @@ a {
 }
 
 .main-text {
-	width: 400px;
+	width: 400px;	
+}
+
+.main-text h1 {
+	font-size: var(--hero-main-text-size);
+	color: var(--hero-main-text-color);
+	font-weight: var(--hero-main-text-weight);
+}
+
+.main-text p {
+	font-size: var(--hero-secondary-text-size);
+	color: var(--hero-secondary-text-color);
 }
 
 .main-image {
 	width: 400px;
+}
+
+.sign-up-button-main {
+	background-color: var(--button-color);
+	border: none;
+	border-radius: 5px;
+	color: white;
 }
 
 .middle-section {
@@ -77,6 +102,12 @@ a {
 	margin: 0 auto;
 	text-align: center;
 	color: black;
+}
+
+.middle-section h2 {
+	font-size: var(--information-text-size);
+	color: var(--information-text-color);
+	font-weight: var(--information-text-weight);
 }
 
 .box-frame {
@@ -92,8 +123,8 @@ a {
 }
 
 .ilustration-box {
-	border: 3px solid lightblue;
-	border-radius: 5px;
+	border: 3px solid var(--button-color);
+	border-radius: 10px;
 	width: 150px;
 	height: 150px;
 }
@@ -122,7 +153,7 @@ a {
 }
 
 .call-to-action {
-	background-color: lightblue;
+	background-color: var(--button-color);
 	width: 800px;
 	border-radius: 5px;
 	margin: 0 auto;
