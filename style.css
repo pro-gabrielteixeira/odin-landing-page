@@ -1,10 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+:root {
+	--dark-background-color: #1F2937;
+	--hero-main-text-size: 48px;
+	--hero-main-text-color: #F9FAF8;
+	--hero-main-text-weight: 900;
+	--hero-secondary-text-size: 18px;
+	--hero-secondary-text-color: #E5E7EB;
+	--header-logo-size:24px;
+	--header-logo-text: #F9FAF8;
+	--button-color: #3882F6;
+	--information-text-size: 38px;
+	--information-text-color: #1F2937;
+	--information-text-weight: 900;
+	--quote-section-background-color: #E5E7EB;
+	--quote-text-size: 36px;
+	--quote-text-weight: light;
+	--quote-text-style: italic;
+	--quote-text-color: #1F2937;
+}
+
+* {
+	font-family: Roboto;
+}
+
 body {
 	margin: 0 auto;
 	color: white;
 }
 
 header {
-	background-color: #1f2937;
+	background-color: var(--dark-background-color);
 }
 
 .nav-bar {
@@ -53,6 +79,13 @@ a {
 	color: black;
 }
 
+.box-frame {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 150px;
+}
+
 .middle-box {
 	display: flex;
 	justify-content: space-around;
@@ -66,8 +99,7 @@ a {
 }
 
 .quote-section {
-	background-color: grey;
-	color: #101010;
+	background-color: var(--quote-section-background-color);
 	margin: 0 auto;
 }
 
@@ -76,6 +108,14 @@ a {
 	margin: 0 auto;
 	text-align: center;
 }
+
+.quote {
+	color: var(--quote-text-color);
+	font-style: var(--quote-text-style);
+	font-size: var(--quote-text-size);
+	font-weight: var(--quote-text-weight);
+}
+
 .quote-author{
 	text-align: right;
 	margin-right: 50px;
@@ -89,7 +129,7 @@ a {
 }
 
 footer {
-	background-color: #1f2937;
+	background-color: var(--dark-background-color);
 	height: 50px;
 	display: flex;
 	justify-content: center;
